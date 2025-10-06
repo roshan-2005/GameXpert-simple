@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="https://ibb.co/hRvdPBvm" type="image/x-icon">
+  <title>GameXpert | About</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 🎬 Background Video -->
+  <video autoplay muted loop playsinline preload="auto" class="bg-vid">
+    <source src="https://res.cloudinary.com/dtsxtrckv/video/upload/v1759765797/gamevid2_rqjbrs.mp4" type="video/mp4">
+  </video>
+
+  <!-- 🔝 Navigation -->
+  <header class="nav">
+    <h1 class="logo">Game<span class="x">X</span>pert</h1>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="https://www.crazygames.com/" target="_blank">Online Games</a></li>
+      <li><a href="https://store.steampowered.com/games/" target="_blank">Buy Games</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+    </ul>
+  </header>
+
+  <!-- 🧠 About Section -->
+  <section class="section about-section fade-in">
+    <h1 class="heading">About GameXpert</h1>
+    <div class="glass-card">
+      <p class="para">
+        GameXpert is your ultimate destination for gaming. From AAA titles to indie gems,
+        we bring gamers together for exploration, competition, and fun.
+      </p>
+    </div>
+
+    <!-- 🎮 Play -->
+    <div class="content-block glass-card fade-in">
+      <h2 class="sub">🎮 Play</h2>
+      <ul class="list">
+        <li>Access a wide range of genres: Action, Adventure, Strategy & more.</li>
+        <li>Play with friends or join global tournaments.</li>
+        <li>Enjoy smooth gameplay powered by cutting-edge servers.</li>
+      </ul>
+    </div>
+
+    <!-- 💬 Discuss -->
+    <div class="content-block glass-card fade-in">
+      <h2 class="sub">💬 Discuss</h2>
+      <ul class="list">
+        <li>Share walkthroughs, strategies, and pro tips.</li>
+        <li>Discuss the latest trends & news.</li>
+        <li>Connect, collaborate, and form gaming squads.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 🚀 Footer -->
+  <footer>
+    <p>.2025 GameXpert.</p>
+  </footer>
+
+  <!-- 🔹 Scroll Fade-in JS -->
+  <script>
+    const faders = document.querySelectorAll('.fade-in');
+    const options = { threshold: 0.3 };
+    const appearOnScroll = new IntersectionObserver(function(entries, appearOnScroll) {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('appear');
+        appearOnScroll.unobserve(entry.target);
+      });
+    }, options);
+    faders.forEach(fader => appearOnScroll.observe(fader));
+  </script>
+</body>
+</html>
